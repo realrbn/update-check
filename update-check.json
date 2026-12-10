@@ -74,7 +74,7 @@
     },
 
     "1713176": {
-      "message": " ",
+      "message": "",
       "showMessage": false,
 
       "fabric": {
@@ -104,9 +104,9 @@
           "changelog": ""
         },
         "26.4": {
-          "latest": "1.9.3",
+          "latest": "2.0.0",
           "url": "https://www.curseforge.com/minecraft/mc-mods/better-xray",
-          "changelog": ""
+          "changelog": "Performance improvements & bug fixes"
         }
       },
 
