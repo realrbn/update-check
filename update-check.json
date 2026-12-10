@@ -74,6 +74,9 @@
     },
 
     "1713176": {
+      "message": " ",
+      "showMessage": false,
+
       "fabric": {
         "1.20.1": {
           "latest": "1.8.0",
