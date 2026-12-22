@@ -95,37 +95,37 @@
 
       "fabric": {
         "1.20.1": {
-          "latest": "1.8.0",
+          "latest": "2.2.0",
           "url": "https://www.curseforge.com/minecraft/mc-mods/better-xray",
           "changelog": ""
         },
         "1.21.1": {
-          "latest": "1.8.0",
+          "latest": "2.2.0",
           "url": "https://www.curseforge.com/minecraft/mc-mods/better-xray",
           "changelog": ""
         },
         "1.21.11": {
-          "latest": "1.9.0",
+          "latest": "2.2.0",
           "url": "https://www.curseforge.com/minecraft/mc-mods/better-xray",
           "changelog": ""
         },
         "26.2": {
-          "latest": "1.9.0",
+          "latest": "2.2.0",
           "url": "https://www.curseforge.com/minecraft/mc-mods/better-xray",
           "changelog": ""
         },
         "26.3": {
-          "latest": "1.9.0",
+          "latest": "2.2.0",
           "url": "https://www.curseforge.com/minecraft/mc-mods/better-xray",
           "changelog": ""
         },
         "26.4": {
-          "latest": "2.0.0",
+          "latest": "2.2.0",
           "url": "https://www.curseforge.com/minecraft/mc-mods/better-xray",
           "changelog": ""
         },
         "26.4.1": {
-          "latest": "2.1.0",
+          "latest": "2.2.0",
           "url": "https://www.curseforge.com/minecraft/mc-mods/better-xray",
           "changelog": ""
         }
@@ -133,37 +133,37 @@
 
       "forge": {
         "1.20.1": {
-          "latest": "1.8.0",
+          "latest": "2.2.0",
           "url": "https://www.curseforge.com/minecraft/mc-mods/better-xray",
           "changelog": ""
         },
         "1.21.1": {
-          "latest": "1.8.0",
+          "latest": "2.2.0",
           "url": "https://www.curseforge.com/minecraft/mc-mods/better-xray",
           "changelog": ""
         },
         "1.21.11": {
-          "latest": "2.1.0",
+          "latest": "2.2.0",
           "url": "https://www.curseforge.com/minecraft/mc-mods/better-xray",
           "changelog": ""
         },
         "26.2": {
-          "latest": "2.1.0",
+          "latest": "2.2.0",
           "url": "https://www.curseforge.com/minecraft/mc-mods/better-xray",
           "changelog": ""
         },
         "26.3": {
-          "latest": "2.1.0",
+          "latest": "2.2.0",
           "url": "https://www.curseforge.com/minecraft/mc-mods/better-xray",
           "changelog": ""
         },
         "26.4": {
-          "latest": "2.0.0",
+          "latest": "2.2.0",
           "url": "https://www.curseforge.com/minecraft/mc-mods/better-xray",
           "changelog": ""
         },
         "26.4.1": {
-          "latest": "2.1.0",
+          "latest": "2.2.0",
           "url": "https://www.curseforge.com/minecraft/mc-mods/better-xray",
           "changelog": ""
         }
@@ -171,32 +171,32 @@
 
       "neoforge": {
         "1.21.1": {
-          "latest": "1.8.0",
+          "latest": "2.2.0",
           "url": "https://www.curseforge.com/minecraft/mc-mods/better-xray",
           "changelog": ""
         },
         "1.21.11": {
-          "latest": "1.9.0",
+          "latest": "2.2.0",
           "url": "https://www.curseforge.com/minecraft/mc-mods/better-xray",
           "changelog": ""
         },
         "26.2": {
-          "latest": "1.9.0",
+          "latest": "2.2.0",
           "url": "https://www.curseforge.com/minecraft/mc-mods/better-xray",
           "changelog": ""
         },
         "26.3": {
-          "latest": "1.9.0",
+          "latest": "2.2.0",
           "url": "https://www.curseforge.com/minecraft/mc-mods/better-xray",
           "changelog": ""
         },
         "26.4": {
-          "latest": "2.1.2",
+          "latest": "2.2.0",
           "url": "https://www.curseforge.com/minecraft/mc-mods/better-xray",
           "changelog": ""
         },
         "26.4.1": {
-          "latest": "2.1.2",
+          "latest": "2.2.0",
           "url": "https://www.curseforge.com/minecraft/mc-mods/better-xray",
           "changelog": ""
         }
